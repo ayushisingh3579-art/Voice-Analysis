@@ -1,0 +1,138 @@
+/*
+Voice Emotion Analyzer - Additional Styles
+This file contains additional CSS styles for the dashboard.
+*/
+
+/* Base styles are already in index.html, this file adds extra styling */
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Animation classes */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-in {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Chart container enhancements */
+.chart-container {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chart-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Button enhancements */
+button {
+    outline: none;
+}
+
+button:focus {
+    box-shadow: 0 0 0 3px rgba(0, 217, 255, 0.5);
+}
+
+/* Table enhancements */
+.timeline-table {
+    font-size: 0.95rem;
+}
+
+.timeline-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .summary-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .summary-card .value {
+        font-size: 1.4rem;
+    }
+    
+    .chart-wrapper {
+        height: 250px;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .upload-section,
+    .loading,
+    .analyze-btn,
+    .record-btn {
+        display: none;
+    }
+    
+    .chart-container {
+        break-inside: avoid;
+    }
+}
+
+/* Dark mode support (for future enhancement) */
+@media (prefers-color-scheme: dark) {
+    /* Already optimized for dark mode */
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+    body {
+        background: #000;
+    }
+    
+    .chart-container,
+    .upload-section,
+    .results-header,
+    .timeline-section {
+        border: 2px solid #fff;
+    }
+}

@@ -1,0 +1,30 @@
+# Voice Emotion Analyzer - Requirements
+
+# Flask and web framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Audio processing
+librosa==0.10.1
+soundfile==0.12.1
+numpy==1.24.3
+
+# Machine learning
+scikit-learn==1.3.2
+
+# Image processing
+opencv-python==4.8.1.78
+Pillow==10.1.0
+
+# Deep learning for face detection
+tensorflow==2.15.0
+keras==2.15.0
+
+# Charts and visualization
+Chart.js==4.4.1
+
+# File handling
+python-dotenv==1.0.0
+
+# For deployment
+gunicorn==21.2.0
